@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head><title>Icon Generator</title></head>
+<body>
+<canvas id="c" width="192" height="192"></canvas>
+<canvas id="c2" width="512" height="512"></canvas>
+<script>
+const c = document.getElementById('c');
+const ctx = c.getContext('2d');
+ctx.fillStyle = '#667eea';
+ctx.beginPath();
+ctx.roundRect(0, 0, 192, 192, 24);
+ctx.fill();
+ctx.font = '80px Arial';
+ctx.fillStyle = 'white';
+ctx.textAlign = 'center';
+ctx.fillText('👤', 96, 120);
+document.write('<img src="'+c.toDataURL()+'" />');
+
+const c2 = document.getElementById('c2');
+const ctx2 = c2.getContext('2d');
+ctx2.fillStyle = '#667eea';
+ctx2.beginPath();
+ctx2.roundRect(0, 0, 512, 512, 64);
+ctx2.fill();
+ctx2.font = '200px Arial';
+ctx2.fillStyle = 'white';
+ctx2.textAlign = 'center';
+ctx2.fillText('👤', 256, 300);
+document.write('<br><img src="'+c2.toDataURL()+'" />');
+</script>
+</body>
+</html>
